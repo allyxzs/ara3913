@@ -1,0 +1,33 @@
+{
+ "n": 3913,
+ "name": "Reserve Diary",
+ "function": "financial diary of emergency fund with timeline, milestones and monthly retrospective",
+ "palette": "#facc15",
+ "layout": "pilltop",
+ "port": 39130,
+ "defaults": [
+  48.0,
+  3.0,
+  4500.0,
+  3750.0
+ ],
+ "result": [
+  750.0,
+  250.0,
+  16.67,
+  16.0
+ ],
+ "inputs": [
+  "Diary entries",
+  "Months covered",
+  "Total money in",
+  "Total money out"
+ ],
+ "outputs": [
+  "Net over the period",
+  "Average net per month",
+  "Kept share of money in (%)",
+  "Entries per month"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"42\" cy=\"60\" r=\"24\" fill=\"none\" stroke=\"#facc15\" stroke-width=\"9\"/><path d=\"M62 60 H106 M92 60 V80 M106 60 V86\" stroke=\"#facc15\" stroke-width=\"9\"/></svg>"
+}
