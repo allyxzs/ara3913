@@ -1,0 +1,10 @@
+name: ara3913
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Reserve Diary — financial diary of emergency fund with timeline, milestones and monthly retrospective (ARA 3913, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3913:
+    main: src/main.cr
